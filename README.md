@@ -1,5 +1,11 @@
 # Cloud & DevOps Lab | Redha Ferdi
 
+<!-- pinkred:identity:start -->
+**pinkred Cloud & DevOps Lab — Redha Ferdi**
+
+*Architecture cloud hybride · Infrastructure as Code & DevSecOps*
+<!-- pinkred:identity:end -->
+
 Azure • AWS • Google Cloud • Docker • Kubernetes • Terraform • CI/CD
 
 Laboratoire de démonstration consacré à la conteneurisation, l'Infrastructure as Code, la sécurité opérationnelle et les pratiques BUILD & RUN. Il illustre une démarche technique en complément de mon expérience professionnelle d'infrastructure et de mes formations cloud.
@@ -71,6 +77,8 @@ Ce dépôt est un laboratoire pédagogique original, pas une preuve de mise en p
 Projet personnel de démonstration technique, développé dans le cadre de ma veille technologique et de ma démarche d'amélioration continue. Les scénarios sont documentés et validés dans un environnement de laboratoire contrôlé.
 
 La validation porte exclusivement sur les scénarios explicitement testés ; les limites, prérequis et éléments non testés restent indiqués dans la documentation.
+
+**Redha Ferdi — Infrastructure & Operations / IT Architecture / Cybersecurity**
 
 **Redha Ferdi | pinkred**
 <!-- pinkred:signature:end -->
