@@ -1,10 +1,8 @@
 # Cloud & DevOps Lab | Redha Ferdi
 
-<!-- pinkred:identity:start -->
 **pinkred Cloud & DevOps Lab — Redha Ferdi**
 
 *Architecture cloud hybride · Infrastructure as Code & DevSecOps*
-<!-- pinkred:identity:end -->
 
 Azure • AWS • Google Cloud • Docker • Kubernetes • Terraform • CI/CD
 
@@ -69,16 +67,12 @@ Les trois exemples cloud sont à examiner et valider séparément. Ne pas lancer
 
 ## Statut de validation
 
-Les tests Python et les vérifications statiques des manifestes sont exécutés localement. Docker, Kubernetes et Terraform n'étant pas présents dans l'environnement de création, aucun build de conteneur ni déploiement cloud/Kubernetes n'a été exécuté ici. Les workflows GitHub Actions proposent des vérifications supplémentaires ; ils n'appliquent aucun plan Terraform.
+Les tests Python et les vérifications statiques des manifestes ont été exécutés. Le build Docker et les déploiements Kubernetes et Terraform restent à valider dans un laboratoire dédié. Les workflows GitHub Actions proposent des contrôles complémentaires, sans appliquer de plan Terraform.
 
 Ce dépôt est un laboratoire pédagogique original, pas une preuve de mise en production cloud ni une architecture certifiée. Les choix de versions et de taille sont des hypothèses de démonstration.
 
-<!-- pinkred:signature:start -->
-Projet personnel de démonstration technique, développé dans le cadre de ma veille technologique et de ma démarche d'amélioration continue. Les scénarios sont documentés et validés dans un environnement de laboratoire contrôlé.
-
-La validation porte exclusivement sur les scénarios explicitement testés ; les limites, prérequis et éléments non testés restent indiqués dans la documentation.
+Projet personnel de démonstration technique, développé dans le cadre de ma veille technologique et de ma démarche d'amélioration continue.
 
 **Redha Ferdi — Infrastructure & Operations / IT Architecture / Cybersecurity**
 
 **Redha Ferdi | pinkred**
-<!-- pinkred:signature:end -->
